@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de IP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="encabezado">
+    <div class="logo">
+        <img src="logo.png" alt="Logo">
+    </div>
+
+    <div class="titulo">
+        <h1>UNIDAD EDUCATIVA "HISPANO AMÉRICA"</h1>
+        <h2>PROYECTO INTERMODULAR</h2>
+    </div>
+</header>
+
+<main class="contenedor">
+
+    <h2 class="titulo-principal">GENERADOR DE IP</h2>
+
+    <section class="panel-superior">
+
+        <div class="card clase-box">
+            <fieldset>
+                <legend>Clase de IP</legend>
+
+                <label>
+                    <input type="radio" name="clase" value="A">
+                    CLASE A
+                </label>
+
+                <label>
+                    <input type="radio" name="clase" value="B">
+                    CLASE B
+                </label>
+
+                <label>
+                    <input type="radio" name="clase" value="C">
+                    CLASE C
+                </label>
+            </fieldset>
+
+            <fieldset class="rango-box">
+                <legend>Rango de IP</legend>
+                <input type="text" id="rango1" readonly>
+                <span>a</span>
+                <input type="text" id="rango2" readonly>
+            </fieldset>
+
+            <button id="btnConfirmar" class="btn confirmar">Confirmar clase</button>
+        </div>
+
+        <div class="card ip-box">
+            <h3>Ingrese dirección IP</h3>
+
+            <div class="octetos">
+                <input type="text" id="oct1" maxlength="3" inputmode="numeric" disabled>
+                <input type="text" id="oct2" maxlength="3" inputmode="numeric" disabled>
+                <input type="text" id="oct3" maxlength="3" inputmode="numeric" disabled>
+                <input type="text" id="oct4" maxlength="3" inputmode="numeric" disabled>
+            </div>
+
+            <div class="acciones-ip">
+                <div class="subredes">
+                    <label>¿Cuántas IP desea ingresar?</label>
+                    <input type="text" id="subredes" inputmode="numeric" disabled>
+                </div>
+
+                <button id="btnValidar" class="btn validar" disabled>Validar IP</button>
+                <button id="btnGenerar" class="btn generar" disabled>Generar IP</button>
+                <button id="btnBorrar" class="btn borrar" disabled>Borrar</button>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="resultado">
+
+        <h2>RESULTADO</h2>
+
+        <div class="resultado-grid">
+
+            <div class="card ingresada">
+                <h3>Dirección IP ingresada</h3>
+
+                <label>IP ingresada</label>
+                <input type="text" id="ipIngresada" readonly>
+
+                <label>Máscara</label>
+                <input type="text" id="mascaraBase" readonly>
+
+                <label>Última generada</label>
+                <input type="text" id="ultimaGenerada" readonly>
+
+                <label>Salto de red</label>
+                <input type="text" id="saltoRed" readonly>
+
+                <button id="btnSalir" class="btn salir">Salir</button>
+            </div>
+
+            <div class="tabla-card">
+                <h3>IP generada</h3>
+
+                <div class="tabla">
+                    <div>
+                        <h4>#IP</h4>
+                        <ul id="lista1"></ul>
+                    </div>
+
+                    <div>
+                        <h4>IP</h4>
+                        <ul id="lista2"></ul>
+                    </div>
+
+                    <div>
+                        <h4>Primera IP disponible</h4>
+                        <ul id="lista3"></ul>
+                    </div>
+
+                    <div>
+                        <h4>Última IP generada</h4>
+                        <ul id="lista4"></ul>
+                    </div>
+
+                    <div>
+                        <h4>Broadcast</h4>
+                        <ul id="lista5"></ul>
+                    </div>
+
+                    <div>
+                        <h4>Máscara de subred</h4>
+                        <ul id="lista6"></ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
